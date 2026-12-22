@@ -1,0 +1,75 @@
+{
+ "ts": "2026-12-22T08:45:57Z",
+ "tip": 9784857,
+ "cumm_reward": 364072,
+ "claims_enabled": "0x03",
+ "n_holders": 3144,
+ "holders_found": 2385,
+ "elapsed_s1": 307,
+ "batch_errors": 12,
+ "batches": [
+  {
+   "from": 0,
+   "n": 200,
+   "raw": "{'exc': 'HTTP Error 429: Too Many Requests'}"
+  },
+  {
+   "from": 200,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 400,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 600,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 800,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 1000,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504492, read_count: 405, run"
+  },
+  {
+   "from": 1200,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 1400,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 1600,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 1800,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 2000,
+   "n": 200,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  },
+  {
+   "from": 2200,
+   "n": 185,
+   "raw": "{'error': \"{'okay': False, 'cause': 'RuntimeCheck(CostBalanceExceeded(ExecutionCost { write_length: 0, write_count: 0, read_length: 504284, read_count: 405, run"
+  }
+ ],
+ "hits_count": 0,
+ "hits": [],
+ "elapsed": 328
+}
