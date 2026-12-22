@@ -1,0 +1,18 @@
+{
+ "ts": "2026-12-22T08:36:37Z",
+ "tip": 9784772,
+ "burn": 981145,
+ "cumm_reward": 364059,
+ "claims_enabled": "0x03",
+ "pos_zest_v3": "0x0c0000000406616374697665041764656163746976617465642d63756d6d2d726577617264010000000000000000000000000002debc07726573657276650616fccbffdcbe00c51b5a194600ac486ed2d488db5f0e7661756c742d737473747862746305746f74616c010000000000000000000000000021b8d0",
+ "sample_idx0_raw": "0x0a0516099fb88926d82f30b2f40eaf3ee423cb725bdb3b",
+ "n_holders": 3144,
+ "holders_found": 3144,
+ "elapsed_s1": 21,
+ "positives_count": 0,
+ "hp_errors": 3144,
+ "elapsed_s2": 153,
+ "positives": [],
+ "frozen_candidates": [],
+ "elapsed": 153
+}
