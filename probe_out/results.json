@@ -1,0 +1,358 @@
+{
+ "ts": "2026-12-22T07:40:37Z",
+ "host": "https://api.hiro.so",
+ "info": {
+  "network_id": 1,
+  "stacks_tip_height": 9784322,
+  "stacks_tip_burn_block_height": null,
+  "burn_block_height": 981143,
+  "stacks_tip_hash": null
+ },
+ "diag": {
+  "ok": "{\"okay\":true,\"result\":\"0x0701000000000000000000002663b4685395\"}"
+ },
+ "calls": {
+  "dao": {
+   "get-contracts-enabled": "0x03"
+  },
+  "data-stx-v2": {
+   "get-escrow-cores": "0x0b000000080616099fb88926d82f30b2f40eaf3ee423cb725bdb3b14737461636b696e672d64616f2d636f72652d76310616099fb88926d82f30b2f40eaf3ee423cb725bdb3b14737461636b696e672d64616f2d636f72652d76320616099fb88926d82f30b2f40eaf3ee423cb725bdb3b14737461636b696e672d64616f2d636f72652d76330616099fb88926d82f30b2f40eaf3ee423cb725bdb3b14737461636b696e672d64616f2d636f72652d76340616099fb88926d82f30b2f40eaf3ee423cb725bdb3b14737461636b696e672d64616f2d636f72652d76350616099fb88926d82f30b2f40eaf3ee423cb725bdb3b14737461636b696e672d64616f2d636f72652d76360616099fb88926d82f30b2f40eaf3ee423cb725bdb3b18737461636b696e672d64616f2d636f72652d7374782d76310616099fb88926d82f30b2f40eaf3ee423cb725bdb3b18737461636b696e672d64616f2d636f72652d7374782d7632",
+   "get-live-escrow": "0x0100000000000000000000028d4ec9cd49",
+   "get-stx-per-ststx": "0x0100000000000000000000000000125f1f",
+   "get-stx-per-ststx-up": "0x0100000000000000000000000000125f20"
+  },
+  "stx-reserve-v2": {
+   "get-escrow-cores": "0x0b000000040616099fb88926d82f30b2f40eaf3ee423cb725bdb3b18737461636b696e672d64616f2d636f72652d6274632d76310616099fb88926d82f30b2f40eaf3ee423cb725bdb3b18737461636b696e672d64616f2d636f72652d6274632d76320616099fb88926d82f30b2f40eaf3ee423cb725bdb3b18737461636b696e672d64616f2d636f72652d6274632d76330616099fb88926d82f30b2f40eaf3ee423cb725bdb3b1d737461636b696e672d64616f2d636f72652d73747374786274632d7631",
+   "get-escrowed-ststxbtc": "0x010000000000000000000000069fc4cfbb",
+   "get-stx-for-ststxbtc": "0x01000000000000000000001bae992f0a50",
+   "get-stx-for-ststxbtc-idle": "0x01000000000000000000000387ecb2c087",
+   "get-stx-for-withdrawals": "0x01000000000000000000000278767ae3b1",
+   "get-stx-for-withdrawals-ststxbtc": "0x01000000000000000000000386c83ace2a",
+   "get-stx-staking": "0x010000000000000000000040d1cc078f2b",
+   "get-stx-balance": "0x0100000000000000000000087b3c5633aa",
+   "get-total-stx": "0x0100000000000000000000494d085dc2d5",
+   "get-stx-available": "0x0100000000000000000000027ad9288f72"
+  },
+  "ststx-token": {
+   "get-total-supply": "0x0701000000000000000000002663b4685395"
+  },
+  "ststxbtc-token": {
+   "get-total-supply": "0x070100000000000000000000000000000000"
+  },
+  "ststxbtc-token-v2": {
+   "get-total-supply": "0x0701000000000000000000001bb538f3da0b"
+  },
+  "stbtc-token": {
+   "get-total-supply": "0x0701000000000000000000000010020826f2"
+  },
+  "data-stbtc-v1": {
+   "get-sbtc-per-stbtc": "0x0100000000000000000000000005ffc0b1",
+   "get-sbtc-per-stbtc-up": "0x0100000000000000000000000005ffc0b2",
+   "get-pending-shares": "0x010000000000000000000000003147db64"
+  },
+  "stbtc-reserve": {
+   "get-sbtc-for-withdrawals": "0x01000000000000000000000000318d567d",
+   "get-sbtc-staking": "0x0100000000000000000000000ebcf95900",
+   "get-sbtc-balance": "0x010000000000000000000000015f873d6e",
+   "get-total-sbtc": "0x010000000000000000000000101c80966e",
+   "get-sbtc-available": "0x010000000000000000000000012df9e6f1"
+  },
+  "stacking-dao-core-stx-v2": {
+   "get-shutdown-deposits": "0x04",
+   "get-shutdown-init-withdraw": "0x04",
+   "get-shutdown-withdraw": "0x04",
+   "get-shutdown-withdraw-idle": "0x04",
+   "get-withdraw-fee": "0x0100000000000000000000000000000000",
+   "get-withdraw-idle-fee": "0x0100000000000000000000000000000064"
+  },
+  "stacking-dao-core-ststxbtc-v2": {
+   "get-shutdown-deposits": "0x04",
+   "get-shutdown-init-withdraw": "0x04",
+   "get-shutdown-withdraw": "0x04",
+   "get-shutdown-withdraw-idle": "0x04",
+   "get-withdraw-fee": "0x0100000000000000000000000000000000",
+   "get-withdraw-idle-fee": "0x0100000000000000000000000000000064",
+   "get-treasury": "0x0516001c2649c8303d62e977388469ce20ea09d9737f"
+  },
+  "stacking-dao-core-stbtc-v1": {
+   "get-shutdown-deposits": "0x03",
+   "get-shutdown-init-withdraw": "0x04",
+   "get-shutdown-withdraw": "0x04",
+   "get-shutdown-withdraw-idle": "0x04",
+   "get-withdraw-fee": "0x0100000000000000000000000000000000",
+   "get-withdraw-idle-fee": "0x0100000000000000000000000000000064",
+   "get-treasury": {
+    "error": {
+     "okay": false,
+     "cause": "RuntimeCheck(UndefinedFunction(\"get-treasury\"))"
+    }
+   }
+  },
+  "strategy-v6": {
+   "get-manager": "0x0a0516832555fdc522162f002c933946c4aa4939433c10"
+  },
+  "rewards-stx-v2": {
+   "get-keeper": "0x0a05163e68475a7ff041e452a634d9285ff464dded1fce",
+   "get-streaming-remaining": "0x010000000000000000000000188b38d0b0",
+   "get-ready-to-release": "0x010000000000000000000000002f35c29e",
+   "get-stx-balance": "0x01000000000000000000000018ba6e9942"
+  },
+  "rewards-pox5-v1": {
+   "get-keeper": "0x0a05169a2c067d65858c62bfbf27313a5db496b9c5a098",
+   "get-streaming-remaining": "0x0100000000000000000000000007c91bf0",
+   "get-ready-to-release": "0x0100000000000000000000000000000000",
+   "get-stx-reward-recipient": "0x0a051652e25977ec27e4306939d6a40911dc382623d14c",
+   "get-stx-bps": {
+    "error": {
+     "okay": false,
+     "cause": "RuntimeCheck(UndefinedFunction(\"get-stx-bps\"))"
+    }
+   },
+   "get-ststxbtc-bps": "0x010000000000000000000000000000083c",
+   "get-sbtc-balance": "0x0100000000000000000000000007c91e70",
+   "get-release-end-block": "0x01000000000000000000000000000f006f"
+  },
+  "data-pools-stbtc-v1": {
+   "get-pool-commission": "0x01000000000000000000000000000003e8",
+   "get-pool-owner-receiver": "0x0a0516001c2649c8303d62e977388469ce20ea09d9737f",
+   "get-pool-owner-share": "0x0100000000000000000000000000001d4c"
+  },
+  "ststxbtc-data-v2": {
+   "get-withdraw-cooldown-blocks": "0x0100000000000000000000000000000834"
+  },
+  "withdraw-data-stx-v2": {
+   "get-withdraw-unlock-burn-height": "0x01000000000000000000000000000f00cb"
+  },
+  "withdraw-data-stbtc": {
+   "get-withdraw-unlock-burn-height": "0x01000000000000000000000000000f08ff"
+  },
+  "ststxbtc-tracking-v2": {
+   "get-claims-enabled": "0x03"
+  },
+  "ststxbtc-tracking-data-v2": {
+   "get-total-supply": "0x01000000000000000000001bb538f3da0b",
+   "get-next-holder-index": "0x0100000000000000000000000000000c48",
+   "get-cumm-reward": "0x0100000000000000000000000000058e1b"
+  },
+  "commission-sbtc-v1": {
+   "get-signer-basispoints": "0x0100000000000000000000000000002710",
+   "get-sbtc-balance": "0x0100000000000000000000000000000000"
+  },
+  "signer-payout-v1": {
+   "get-keeper": "0x0a05167a804446e2213f0cbb712b35bfdbc9ab88ee020c",
+   "get-sbtc-balance": "0x010000000000000000000000000199bc21"
+  },
+  "reward-split-calculator-v1": {
+   "get-r-target": "0x01000000000000000000000000000003e8",
+   "get-alpha-max-bps": "0x0100000000000000000000000000001388",
+   "get-gamma-bps": "0x0100000000000000000000000000002710",
+   "get-lambda-bps": "0x0100000000000000000000000000000bb8",
+   "get-ema-delta": "0x0000000000000000000000000000000000"
+  },
+  "signer-admin-v1": {
+   "get-signer-admin": {
+    "error": {
+     "okay": false,
+     "cause": "RuntimeCheck(UndefinedFunction(\"get-signer-admin\"))"
+    }
+   }
+  }
+ },
+ "sources": {
+  "dao": {
+   "len": 3404,
+   "sha256": "a40f53e543a810456891f9e3d5d2f09ec8f91690ff4fb1554d8384f899ac1e0d",
+   "publish_height": 132118
+  },
+  "data-stx-v2": {
+   "len": 1864,
+   "sha256": "a5f62a879853a7ed654c558d4af8936e62efd0613a1d6cc772793ab02c1c91fc",
+   "publish_height": 8712012
+  },
+  "stx-reserve-v2": {
+   "len": 11815,
+   "sha256": "2e7520ff4cf1b5eb6caef6f50751bf5c4cf8fcfc53c8c1d365f8be85f7f53f19",
+   "publish_height": 8712010
+  },
+  "ststx-token": {
+   "len": 2168,
+   "sha256": "71ca271557294e524e95e6bc1855b6e2ec5be7fd5dcfd1bd87f6ff5f92c4b680",
+   "publish_height": 132118
+  },
+  "ststxbtc-token-v2": {
+   "len": 3137,
+   "sha256": "9766e73be4bf0a0b8ff7bdf51ad2798cbafbd6c9edd885f29e320c66c3959004",
+   "publish_height": 1491293
+  },
+  "stbtc-token": {
+   "len": 2174,
+   "sha256": "1b72c6ca641dbf251f307b8892c04408161fa1fd4957ee82fe9263a3454b214c",
+   "publish_height": 8666685
+  },
+  "data-stbtc-v1": {
+   "len": 1447,
+   "sha256": "5ffeb5b54235139975461cfa5145d7d1c4d972a55a7e10422e59d81b3009ad88",
+   "publish_height": 8666689
+  },
+  "stbtc-reserve": {
+   "len": 4742,
+   "sha256": "77a38db774ffd43e2e3a33c27b4b96f9fddaa0cfd8b8f5f94ea1c46ebdf59a24",
+   "publish_height": 8666589
+  },
+  "stacking-dao-core-stx-v2": {
+   "len": 8462,
+   "sha256": "5caf77e0257c2a179e9d5a03bdae52623f6f07f31b7b4a29d21384900581b05e",
+   "publish_height": 8712018
+  },
+  "stacking-dao-core-ststxbtc-v2": {
+   "len": 8079,
+   "sha256": "772c8da5d812f297af5e0b5d85c812264c396f6da18d1cdc8d31773ef8fc2429",
+   "publish_height": 8712020
+  },
+  "stacking-dao-core-stbtc-v1": {
+   "len": 8860,
+   "sha256": "f221645b88f16f4866db1d8d8af14669639f9018cea9b33b517c5ae74384957b",
+   "publish_height": 8666706
+  },
+  "swap-ststx-ststxbtc-v4": {
+   "len": 2926,
+   "sha256": "7159ab25fc91693c2e4dcb12caa1ff5aab5a87266e365c27c60cbcc01e7b2aea",
+   "publish_height": 8712023
+  },
+  "native-pool-v1": {
+   "len": 3090,
+   "sha256": "70937ed913407942ec2575cc15ba8ed0883d0075c531a2c772e9dc21867cfbd2",
+   "publish_height": 8665687
+  },
+  "strategy-v6": {
+   "len": 7116,
+   "sha256": "a074c3470cff3d5ccfc4f3f9cc4ec48265db1114fbba3fcb6279c4ca1e88ae0b",
+   "publish_height": 8667113
+  },
+  "native-pool-signer-manager": {
+   "len": 2761,
+   "sha256": "72b3d5ea72f0b8fd7b1dcaa154d5d88d81ee1fe04e955a6c11be4e8c03eb9fa5",
+   "publish_height": 8665689
+  },
+  "signer-manager-stacking-dao-v1": {
+   "len": 3162,
+   "sha256": "4585077af0601600166bde4843fd780c5916e4fa4d522951fc73841e90eff1f1",
+   "publish_height": 8667131
+  },
+  "signer-manager-bond-1-v1": {
+   "len": 3163,
+   "sha256": "82b89cbfc6f5a7e3e7e21f078bea02b2313ba8d00246095b228b7d5eacaff9c6",
+   "publish_height": 8667210
+  },
+  "signer-admin-v1": {
+   "len": 1433,
+   "sha256": "792c86002c0689bcf691af66062f61b07c98565c6543ae9dd05b57147bcb3272",
+   "publish_height": 8665621
+  },
+  "stx-staker-stacking-dao-v2": {
+   "len": 3355,
+   "sha256": "a1415e94b96176788a63c7e75cbf8730bb5d810b5a6717fc1c52425eb18f4584",
+   "publish_height": 8712047
+  },
+  "stx-staker-blockdaemon-v2": {
+   "len": 3355,
+   "sha256": "a1415e94b96176788a63c7e75cbf8730bb5d810b5a6717fc1c52425eb18f4584",
+   "publish_height": 8712034
+  },
+  "stbtc-staker-bond-1-v2": {
+   "len": 3955,
+   "sha256": "62632c660469f1a8edf8b84c11b2239dd7b587c78350693a0c61df22d853b95b",
+   "publish_height": 8712052
+  },
+  "rewards-stx-v2": {
+   "len": 3726,
+   "sha256": "d758b8e9fe087962b71821440a962e84fd014d4ea93236ca0fed780490d872f0",
+   "publish_height": 8712014
+  },
+  "rewards-pox5-v1": {
+   "len": 8002,
+   "sha256": "cceed94aad6afa318d7e3d74d7a1f78bf4aae12c6cfb677b7556714a9419a338",
+   "publish_height": 8666595
+  },
+  "commission-sbtc-v1": {
+   "len": 2237,
+   "sha256": "f3b3ddbbcf9cc50ddd514ece17a7604c6f6fd5c3d13755ef38dbee24023b715a",
+   "publish_height": 8666591
+  },
+  "signer-payout-v1": {
+   "len": 2775,
+   "sha256": "6a97d4d0b9684c9b5d89e7c2de9c530934674524d3235044da56ad259489f240",
+   "publish_height": 8666582
+  },
+  "reward-split-calculator-v1": {
+   "len": 3720,
+   "sha256": "c7b7b06483504750c0d38d979334cb726086e8b0473c288e009c3536a356fb7c",
+   "publish_height": 8711998
+  },
+  "ststxbtc-tracking-data-v2": {
+   "len": 5214,
+   "sha256": "13817ee6acaa31682a357fda39ee58db540e1bf1e75135fd729a9d978fe59cb1",
+   "publish_height": 1491217
+  },
+  "ststxbtc-tracking-v2": {
+   "len": 8319,
+   "sha256": "1bf9401110f1a5b057c64d5ce354a16cd6250a7777bfa48af3e641c27c2c86c0",
+   "publish_height": 1491256
+  },
+  "ststxbtc-data-v2": {
+   "len": 2056,
+   "sha256": "df2748f3efc119453bc9a5eb07be302fcdaec04157f4ece672b1add43fe1a7ec",
+   "publish_height": 8712008
+  },
+  "withdraw-data-stx-v2": {
+   "len": 2056,
+   "sha256": "df2748f3efc119453bc9a5eb07be302fcdaec04157f4ece672b1add43fe1a7ec",
+   "publish_height": 8712002
+  },
+  "withdraw-data-stbtc": {
+   "len": 2056,
+   "sha256": "df2748f3efc119453bc9a5eb07be302fcdaec04157f4ece672b1add43fe1a7ec",
+   "publish_height": 8666693
+  },
+  "ststx-withdraw-nft-v4": {
+   "len": 2109,
+   "sha256": "2fbc5dea54161c673d3252cba857a29a9e359435f738479c09b3a1418aae6240",
+   "publish_height": 8712000
+  },
+  "ststxbtc-withdraw-nft-v3": {
+   "len": 2109,
+   "sha256": "2fbc5dea54161c673d3252cba857a29a9e359435f738479c09b3a1418aae6240",
+   "publish_height": 8712004
+  },
+  "stbtc-withdraw-nft": {
+   "len": 2109,
+   "sha256": "2fbc5dea54161c673d3252cba857a29a9e359435f738479c09b3a1418aae6240",
+   "publish_height": 8666697
+  },
+  "dao-executor": {
+   "len": 2842,
+   "sha256": "5189c51d32dbccf257b9931e90e28da1cd7d77e60e414f550ab45da1216582a2",
+   "publish_height": 8335341
+  },
+  "dao-multisig": {
+   "len": 10948,
+   "sha256": "62c31f975f0fef07038435da1b1f491f72222558728945fc441386470f072047",
+   "publish_height": 8335344
+  },
+  "data-pools-stbtc-v1": {
+   "len": 1607,
+   "sha256": "bd710808d930736baa342cb6ab47b1e668b9b48339c1ad99d867656ce600c3dd",
+   "publish_height": 8666587
+  },
+  "consensus-staker-trait": {
+   "len": 468,
+   "sha256": "7a7bf3217f2de1b00de07cdb8948d5d08d91365cda504ee64bf1d7a3ac147e4a",
+   "publish_height": 8667112
+  },
+  "stbtc-staker-trait": {
+   "len": 438,
+   "sha256": "75b659d5c806be1abe9a97492d7d498c0706dd5d50c88ef5c4d070305272d43b",
+   "publish_height": 8667110
+  }
+ }
+}
