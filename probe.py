@@ -28,6 +28,10 @@ else:
             s, b = http("POST", url, timeout=30, data=body)
             d = json.loads(b)
             return d.get("result") if d.get("okay") else {"error": d}
+        except urllib.error.HTTPError as e:
+            try: eb = e.read().decode()[:300]
+            except Exception: eb = ""
+            return {"exc": str(e)[:120], "body": eb}
         except Exception as e:
             return {"exc": str(e)[:200]}
     # principal arg helper: standard principal Clarity value 0x05 + version(0x16) + hash160; we only call with DEP as sender and no principal args in this batch.
@@ -58,6 +62,16 @@ else:
         ("reward-split-calculator-v1", ["get-r-target", "get-alpha-max-bps", "get-gamma-bps", "get-lambda-bps", "get-ema-delta"]),
         ("signer-admin-v1", ["get-signer-admin"]),
     ]
+    diag = {}
+    for variant in ("plain",):
+        try:
+            s, b = http("POST", f"{HOST}/v2/contracts/call-read/{DEP}/ststx-token/get-total-supply", timeout=30, data=json.dumps({"sender": DEP, "args": []}).encode())
+            diag["ok"] = b.decode()[:300]
+        except urllib.error.HTTPError as e:
+            diag["err"] = e.code; diag["body"] = e.read().decode()[:500]
+        except Exception as e:
+            diag["exc"] = str(e)[:200]
+    OUT["diag"] = diag
     res = {}
     for c, fns in CALLS:
         res[c] = {}
