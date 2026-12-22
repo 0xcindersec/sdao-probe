@@ -1,0 +1,28 @@
+name: sdao-probe3d
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['probe3d.py','.github/workflows/probe3d.yml']
+permissions:
+  contents: write
+jobs:
+  probe3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          mkdir -p /tmp/out
+          python3 probe3d.py > /tmp/out/probe3d.log 2>&1 || true
+          tail -c 3000 /tmp/out/probe3d.log
+      - name: push data branch
+        run: |
+          git config user.email probe@users.noreply.github.com
+          git config user.name probe
+          git checkout --orphan probe3d-data || git checkout -B probe3d-data
+          rm -rf probe3d_out && mkdir -p probe3d_out && cp -r /tmp/out/. probe3d_out/ || true
+          git add -A probe3d_out
+          git commit -m "sdao probe3d data $(date -u +%FT%TZ)" || true
+          git push -f origin probe3d-data
