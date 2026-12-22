@@ -52,7 +52,8 @@ def gh(i):
 with cf.ThreadPoolExecutor(max_workers=32) as ex:
     for i,r in ex.map(gh, range(N)):
         if isinstance(r,str):
-            if r.startswith("0x0b"): holders.append((i,"0x"+r[4:]))   # some(principal)
+            if r.startswith("0x0a"): holders.append((i,"0x"+r[4:]))   # some(principal)
+            elif r.startswith("0x09"): pass                              # none
             elif r.startswith("0x05"): holders.append((i,r))
 out["holders_found"]=len(holders); out["elapsed_s1"]=round(time.time()-T0)
 positives=[]; errors=0
