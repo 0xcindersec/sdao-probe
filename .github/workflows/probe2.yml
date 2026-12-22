@@ -1,0 +1,28 @@
+name: sdao-probe2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['probe2.py','.github/workflows/probe2.yml']
+permissions:
+  contents: write
+jobs:
+  probe2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          mkdir -p /tmp/out
+          python3 probe2.py > /tmp/out/probe2.log 2>&1 || true
+          tail -c 3000 /tmp/out/probe2.log
+      - name: push data branch
+        run: |
+          git config user.email probe@users.noreply.github.com
+          git config user.name probe
+          git checkout --orphan probe2-data || git checkout -B probe2-data
+          rm -rf probe2_out && mkdir -p probe2_out && cp -r /tmp/out/. probe2_out/ || true
+          git add -A probe2_out
+          git commit -m "sdao probe2 data $(date -u +%FT%TZ)" || true
+          git push -f origin probe2-data
