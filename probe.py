@@ -4,7 +4,7 @@ DEP = "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG"
 HOSTS = ["https://api.hiro.so", "https://api.mainnet.hiro.so", "https://stacks-node-api.mainnet.stacks.co"]
 
 def http(method, url, timeout=40, data=None):
-    req = urllib.request.Request(url, data=data, headers={"User-Agent": "sdao-probe/1.0", "Accept": "application/json"}, method=method)
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": "sdao-probe/1.0", "Accept": "application/json", "Content-Type": "application/json"}, method=method)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.status, r.read()
 
@@ -22,10 +22,10 @@ if HOST is None:
 else:
     OUT["info"] = {k: INFO.get(k) for k in ("network_id","stacks_tip_height","stacks_tip_burn_block_height","burn_block_height","stacks_tip_hash")}
     def call(contract, fn, args=None):
-        q = "args=" + urllib.parse.quote(json.dumps(args or []))
-        url = f"{HOST}/v2/contracts/call-read/{DEP}/{contract}/{fn}?sender={DEP}&{q}"
+        url = f"{HOST}/v2/contracts/call-read/{DEP}/{contract}/{fn}"
+        body = json.dumps({"sender": DEP, "args": args or []}).encode()
         try:
-            s, b = http("GET", url, timeout=30)
+            s, b = http("POST", url, timeout=30, data=body)
             d = json.loads(b)
             return d.get("result") if d.get("okay") else {"error": d}
         except Exception as e:
