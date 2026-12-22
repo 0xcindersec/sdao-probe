@@ -1,0 +1,28 @@
+name: sdao-probeG
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['probeG.py','.github/workflows/probeG.yml']
+permissions:
+  contents: write
+jobs:
+  probeG:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          mkdir -p /tmp/out
+          python3 probeG.py > /tmp/out/probeG.log 2>&1 || true
+          tail -c 2000 /tmp/out/probeG.log
+      - name: push data branch
+        run: |
+          git config user.email probe@users.noreply.github.com
+          git config user.name probe
+          git checkout --orphan probeG-data || git checkout -B probeG-data
+          rm -rf probeG_out && mkdir -p probeG_out && cp -r /tmp/out/. probeG_out/ || true
+          git add -A probeG_out
+          git commit -m "sdao probeG data $(date -u +%FT%TZ)" || true
+          git push -f origin probeG-data
