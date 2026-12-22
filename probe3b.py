@@ -36,7 +36,7 @@ out["claims_enabled"]=callread("ststxbtc-tracking-v2","get-claims-enabled",[])
 # stage 1: holder addresses
 holders=[]; lock=threading.Lock()
 def gh(i):
-    r=callread("ststxbtc-tracking-data-v2","get-holders-index-to-address",["0x"+format(i,"016x")])
+    r=callread("ststxbtc-tracking-data-v2","get-holders-index-to-address",["0x01"+format(i,"032x")])
     return i,r
 with cf.ThreadPoolExecutor(max_workers=32) as ex:
     for i,r in ex.map(gh, range(N)):
