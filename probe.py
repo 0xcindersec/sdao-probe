@@ -23,7 +23,7 @@ else:
     OUT["info"] = {k: INFO.get(k) for k in ("network_id","stacks_tip_height","stacks_tip_burn_block_height","burn_block_height","stacks_tip_hash")}
     def call(contract, fn, args=None):
         url = f"{HOST}/v2/contracts/call-read/{DEP}/{contract}/{fn}"
-        body = json.dumps({"sender": DEP, "args": args or []}).encode()
+        body = json.dumps({"sender": DEP, "arguments": args or []}).encode()
         try:
             s, b = http("POST", url, timeout=30, data=body)
             d = json.loads(b)
@@ -65,7 +65,7 @@ else:
     diag = {}
     for variant in ("plain",):
         try:
-            s, b = http("POST", f"{HOST}/v2/contracts/call-read/{DEP}/ststx-token/get-total-supply", timeout=30, data=json.dumps({"sender": DEP, "args": []}).encode())
+            s, b = http("POST", f"{HOST}/v2/contracts/call-read/{DEP}/ststx-token/get-total-supply", timeout=30, data=json.dumps({"sender": DEP, "arguments": []}).encode())
             diag["ok"] = b.decode()[:300]
         except urllib.error.HTTPError as e:
             diag["err"] = e.code; diag["body"] = e.read().decode()[:500]
